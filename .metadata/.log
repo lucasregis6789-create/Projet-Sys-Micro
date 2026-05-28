@@ -1,0 +1,214 @@
+!SESSION 2026-04-17 18:56:17.478 -----------------------------------------------
+eclipse.buildId=Version 2.0.0
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=fr_FR
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-04-17 19:01:10.086
+!MESSAGE Log4j2 initialized with config file C:\Users\thomi\OneDrive\Bureau\Projetavio\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-04-17 19:03:33.633
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 19:03:50.792
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 19:03:50.795
+!MESSAGE port: 
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-17 19:12:25.292
+!MESSAGE Indexed 'LR_Projet' (25 sources, 106 headers) in 9,06 sec: 10 117 declarations; 46 900 references; 3 unresolved inclusions; 46 syntax errors; 171 unresolved names (0,3 %)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 19:36:12.108
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM3
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 19:36:12.108
+!MESSAGE port: COM3
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 19:39:08.398
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 19:39:08.399
+!MESSAGE port: 
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 19:39:24.514
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM3
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 19:39:24.515
+!MESSAGE port: COM3
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 19:39:50.335
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM3
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 19:39:50.336
+!MESSAGE port: COM3
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 19:40:10.240
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM3
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 19:40:10.241
+!MESSAGE port: COM3
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 20:16:16.379
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 20:16:16.379
+!MESSAGE port: 
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-17 20:25:52.891
+!MESSAGE Indexed 'LR_Projet' (25 sources, 109 headers) in 7,34 sec: 10 330 declarations; 47 037 references; 3 unresolved inclusions; 46 syntax errors; 171 unresolved names (0,3 %)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 20:29:32.924
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM3
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 20:29:32.925
+!MESSAGE port: COM3
+!SESSION 2026-04-17 20:31:10.080 -----------------------------------------------
+eclipse.buildId=Version 2.0.0
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=fr_FR
+Framework arguments:  C:\Users\thomi\OneDrive\Bureau\Projetavio\LR_Projet\.project
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 C:\Users\thomi\OneDrive\Bureau\Projetavio\LR_Projet\.project
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-04-17 20:32:07.747
+!MESSAGE Log4j2 initialized with config file C:\Users\thomi\OneDrive\Bureau\Projetavio\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-04-17 20:32:25.190
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 20:32:28.933
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM3
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 20:32:28.934
+!MESSAGE port: COM3
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-17 20:32:31.079
+!MESSAGE Indexed 'LR_Projet' (25 sources, 109 headers) in 4,82 sec: 10 330 declarations; 47 037 references; 3 unresolved inclusions; 46 syntax errors; 171 unresolved names (0,3 %)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 21:08:17.331
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 21:08:17.332
+!MESSAGE port: 
+!SESSION 2026-04-17 23:36:57.938 -----------------------------------------------
+eclipse.buildId=Version 2.0.0
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=fr_FR
+Framework arguments:  C:\Users\thomi\OneDrive\Bureau\Projetavio\LR_Projet\.project
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 C:\Users\thomi\OneDrive\Bureau\Projetavio\LR_Projet\.project
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-04-17 23:37:26.798
+!MESSAGE Log4j2 initialized with config file C:\Users\thomi\OneDrive\Bureau\Projetavio\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-04-17 23:37:49.675
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-17 23:38:01.800
+!MESSAGE Indexed 'LR_Projet' (25 sources, 109 headers) in 10,9 sec: 11 068 declarations; 64 511 references; 3 unresolved inclusions; 46 syntax errors; 171 unresolved names (0,23 %)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 23:38:04.789
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-17 23:38:04.790
+!MESSAGE port: 
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-18 00:42:15.623
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM3
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-18 00:42:15.632
+!MESSAGE port: COM3
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-18 01:16:39.934
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM3
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-18 01:16:39.976
+!MESSAGE port: COM3
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-18 01:16:40.346
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM3
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-18 01:16:40.346
+!MESSAGE port: COM3
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-18 01:17:28.510
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-18 01:17:28.510
+!MESSAGE port: 
+!SESSION 2026-04-18 10:53:06.426 -----------------------------------------------
+eclipse.buildId=Version 2.0.0
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=fr_FR
+Framework arguments:  C:\Users\thomi\OneDrive\Bureau\Projetavio\LR_Projet\.project
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 C:\Users\thomi\OneDrive\Bureau\Projetavio\LR_Projet\.project
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-04-18 10:53:39.708
+!MESSAGE Log4j2 initialized with config file C:\Users\thomi\OneDrive\Bureau\Projetavio\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-04-18 10:53:57.013
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-18 10:54:03.242
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-18 10:54:03.243
+!MESSAGE port: 
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-18 10:54:05.672
+!MESSAGE Indexed 'LR_Projet' (27 sources, 112 headers) in 7,68 sec: 11 878 declarations; 73 975 references; 3 unresolved inclusions; 46 syntax errors; 171 unresolved names (0,2 %)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-18 11:25:07.141
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM3
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-18 11:25:07.142
+!MESSAGE port: COM3
+!SESSION 2026-04-20 18:32:56.767 -----------------------------------------------
+eclipse.buildId=Version 2.0.0
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=fr_FR
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-04-20 18:33:46.168
+!MESSAGE Log4j2 initialized with config file C:\Users\thomi\OneDrive\Bureau\Projetavio\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-04-20 18:34:15.536
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-20 18:34:25.985
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-04-20 18:34:25.986
+!MESSAGE port: 
